@@ -1,7 +1,7 @@
 github.com/go-augeas/augeas v0.0.0-20261101075521-44aa977de4ad h1:vw+wxjReV46OS1dWFZqeNu9kfp9n6t+sZCfGN7Xa4Ro=
 github.com/go-augeas/augeas v0.0.0-20261101075521-44aa977de4ad/go.mod h1:EsdHeGPJDxj7ceLUGxj3Eo2tbca0ZTkdR9kCuZvMX34=
-github.com/go-encryptions/unixcrypt v0.2.1 h1:pNl9GALnB16NzMXNOHtcvnuJVpWmIFy9mD9p0oywaV8=
-github.com/go-encryptions/unixcrypt v0.2.1/go.mod h1:Ww0M05XzQfqbtMXo6pn6qupeDOVF9WvJ6js43AMuo7U=
+github.com/go-encryptions/unixcrypt v0.3.1 h1:gg0HfvhWArWylgEqEILeVb8DGAilpXBF4X4yHWJMT+w=
+github.com/go-encryptions/unixcrypt v0.3.1/go.mod h1:Ww0M05XzQfqbtMXo6pn6qupeDOVF9WvJ6js43AMuo7U=
 github.com/go-facter/facter v0.0.0-20261101004259-4dafb1d84b43 h1:0iUuWocHisTWYNRvvyUPu0bNhIj3F1pWRHJZmyKaui4=
 github.com/go-facter/facter v0.0.0-20261101004259-4dafb1d84b43/go.mod h1:QOtthkJYvesNfku9hEOQvwmnXE3zzlUBnq6RjYBXOQg=
 github.com/go-hiera/hiera v0.0.0-20261101003848-5d1613be4b0c h1:gbBPwnWVWZPZ+9xroWDFWtLkeREAKWD5ef9j6rS9BUs=
@@ -10,9 +10,9 @@ github.com/go-hocon/hocon v0.0.0-20261101004704-1d2c08b7d9e0 h1:a0GgPHpqgn0ggj/u
 github.com/go-hocon/hocon v0.0.0-20261101004704-1d2c08b7d9e0/go.mod h1:TME1hRYCnUlJcGul5JqKynEmVINMVFLM7+Xir+sfnm4=
 github.com/go-pcore/pcore v0.0.0-20261101003916-bf3cea15d85b h1:AYGxOndJVRG6iD8FNnyiqK38SD1j2yQBfm9XiqJgiTg=
 github.com/go-pcore/pcore v0.0.0-20261101003916-bf3cea15d85b/go.mod h1:r+Tqoy6i8HiDyaoL+gx24t+jCqT4oz2M2PRZj/bs5qE=
-github.com/go-ruby-hcl2/hcl2 v0.0.0-20261112125917-7c338c14fb35 h1:kzXskJWcTQYhn3G07w1K7+7djUpQIiMq7IuoJ3iPM7U=
-github.com/go-ruby-hcl2/hcl2 v0.0.0-20261112125917-7c338c14fb35/go.mod h1:gT6LTmQI+mmSYhXLU4wlN5v17QvgPS1BdGKBCI/NMZs=
+github.com/go-ruby-hcl2/hcl2 v0.0.0-20261210200130-f5c668fa0c56 h1:GNFBVLL31z8QtlbsIxkthMVudI/6RQnzfVlRmEkBXnY=
+github.com/go-ruby-hcl2/hcl2 v0.0.0-20261210200130-f5c668fa0c56/go.mod h1:gT6LTmQI+mmSYhXLU4wlN5v17QvgPS1BdGKBCI/NMZs=
 github.com/go-ruby-yaml/yaml v0.1.0 h1:P+KqEHwp4o1boSvOMmpK6c+PM73bVghwqw2peGfurKg=
 github.com/go-ruby-yaml/yaml v0.1.0/go.mod h1:eGbQIhYT8k6DuOJYyo5WlV4itj/qiCPRy5ZsdhRQRvI=
-golang.org/x/crypto v0.59.0 h1:xS2jhqYbzNrpvkWP2YTDf4TJwBy3ykR03i8vFDxEc7c=
-golang.org/x/crypto v0.59.0/go.mod h1:veDyUwATGs3c+vN3VfTbzViMGXeTBk3WyhBOkn+F/4U=
+golang.org/x/crypto v0.61.0 h1:+NM0C+V6ik1W6g+IfnOCluS/oMe9xRcsUPWL5QRmLqU=
+golang.org/x/crypto v0.61.0/go.mod h1:TGXmdml0XUWQoOrnHpTCpkjJrNiVRC+uPNmK7V7E5Zs=
